@@ -1,0 +1,92 @@
+.container {
+    background-color: rgb(61, 60, 60);
+    width: 310px;
+    height: 450px;
+    margin: auto;
+    margin-top: 90px;
+    display: flex;
+    flex-direction: column;
+}
+
+.display {
+    background-color: grey;
+    height: 100px;
+    border: 1px solid white;
+    padding: 40px 0 0 30px;
+    box-sizing: border-box;
+    font-size: 25px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: black;
+}
+
+button {
+    width: 70px;
+    height: 70px;
+    /* display: block; */
+    font-size: 25px;
+    background-color: rgb(45, 45, 136);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+        background-color: rgb(68, 68, 179);
+}
+
+.buttons {
+    display: flex;
+    flex-grow: 1;
+    background-color: rgb(37, 37, 89);
+    
+}
+
+.numbers {
+    /* background-color: blueviolet; */
+    display: flex;
+    max-width: 280px;
+    padding: 2px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.operators {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* background-color: black; */
+    width: 80px;
+}
+
+.operators button {
+    background-color: rgb(115, 40, 40);
+}
+
+
+.operators button:hover {
+        background-color: rgb(140, 62, 62);
+
+}
+
+
+.operators-equal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: red; */
+}
+
+.equal {
+    background-color: brown;
+}
+
+.decimal:hover,
+.clear:hover {
+    background-color: blueviolet;
+}
